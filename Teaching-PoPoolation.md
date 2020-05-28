@@ -1,7 +1,5 @@
-\#summary A quick guide demonstrating the functionality of PoPoolation
+A quick guide demonstrating the functionality of PoPoolation
 using a small sample data set
-
-\<wiki:toc max\_depth="3" /\>
 
 # Introduction
 
