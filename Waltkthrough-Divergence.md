@@ -1,4 +1,4 @@
-\#summary Walkthrough for calculating the divergence between species
+Walkthrough for calculating the divergence between species
 
 # Requirements
 
