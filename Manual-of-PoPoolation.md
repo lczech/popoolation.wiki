@@ -1,5 +1,3 @@
-# Manual of PoPoolation
-
 ## Requirements
 
   - Perl 5.8 or higher
