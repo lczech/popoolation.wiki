@@ -1,4 +1,4 @@
-\#summary Lists changes in PoPoolation releases
+Lists changes in PoPoolation releases
 
 # 1.2.2
 
